@@ -1,0 +1,6 @@
+{
+  "name": "FILA WORLD",
+  "description": "The digital flagship, sports community, and style assistant for the iconic Korean-Italian sportswear brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
